@@ -11,13 +11,13 @@
   dialog.className = 'cvt-shop-popup';
   dialog.setAttribute('aria-labelledby', 'cvt-shop-title');
   dialog.innerHTML = `
-    <h2 id="cvt-shop-title" class="cvt-shop-sr">H�m nay, b?n th�ch v? g�?</h2>
-    <img class="cvt-shop-art" src="/assets/cvt-shopping-popup.png" alt="Ch?n v? h?p gu, m? g�i gi�n vui. Nam huong v? khoai m�n CVT." width="1536" height="1024">
-    <button class="cvt-shop-close cvt-shop-hotspot" type="button" aria-label="D�ng popup"><span>D�ng</span></button>
+    <h2 id="cvt-shop-title" class="cvt-shop-sr">Hôm nay, bạn thích vị gì?</h2>
+    <img class="cvt-shop-art" src="/assets/cvt-shopping-popup.png" alt="Chọn vị hợp gu, mở gói giòn vui. Năm hương vị khoai môn CVT." width="1536" height="1024">
+    <button class="cvt-shop-close cvt-shop-hotspot" type="button" aria-label="Đóng popup"><span>Đóng</span></button>
     <div class="cvt-shop-actions">
-      <a class="cvt-shop-shopee cvt-shop-hotspot" href="https://shopee.vn/boyo.vn" target="_blank" rel="noopener noreferrer"><span>Mua tr�n Shopee</span></a>
-      <a class="cvt-shop-tiktok cvt-shop-hotspot" href="https://www.tiktok.com/@ly.lyhu" target="_blank" rel="noopener noreferrer"><span>Mua tr�n TikTok</span></a>
-      <button class="cvt-shop-continue cvt-shop-hotspot" type="button"><span>Ti?p t?c kh�m ph�</span></button>
+      <a class="cvt-shop-shopee cvt-shop-hotspot" href="https://shopee.vn/boyo.vn" target="_blank" rel="noopener noreferrer"><span>Mua trên Shopee</span></a>
+      <a class="cvt-shop-tiktok cvt-shop-hotspot" href="https://www.tiktok.com/@ly.lyhu" target="_blank" rel="noopener noreferrer"><span>Mua trên TikTok</span></a>
+      <button class="cvt-shop-continue cvt-shop-hotspot" type="button"><span>Tiếp tục khám phá</span></button>
     </div>`;
   document.body.append(dialog);
   let previousFocus;
