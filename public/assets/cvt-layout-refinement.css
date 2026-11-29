@@ -1,0 +1,13 @@
+/* Preserve original photography proportions in the catalog and homepage. */
+.youth-home .marquee{transform:none}
+.catalog-hero{padding-bottom:40px;background:radial-gradient(ellipse at 50% 85%,#fff9e9 0%,#edf3d5 48%,#dceaab 100%)}
+.catalog-hero h1{font-size:clamp(32px,4.2vw,64px);max-width:900px}
+.catalog-packs{height:auto;min-height:0;max-width:880px;margin:0 auto;padding:24px 16px 8px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,4vw,56px);align-items:center}
+.catalog-packs img,.catalog-packs img:nth-child(2),.catalog-packs img:nth-child(3){display:block;width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain;margin:0;transform:none;animation:none!important;filter:drop-shadow(0 14px 12px #23442b20)}
+.home-moments-compact{padding-top:48px;padding-bottom:48px}
+.home-moment-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.home-moment-grid a{display:block;min-width:0;border:1px solid #0b543015;border-radius:20px;overflow:hidden;background:#fffdf5}
+.home-moment-grid img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:0;transform:none}
+.home-moment-grid h3{margin:0;padding:20px 22px;font-size:18px;line-height:1.5}
+.home-moments-compact .section-head{gap:24px;flex-wrap:wrap}
+@media(max-width:640px){.catalog-hero{padding-bottom:24px}.catalog-packs{padding:12px 0 0;gap:8px}.home-moment-grid{grid-template-columns:1fr;gap:20px}.home-moment-grid a{display:block}.home-moment-grid img{width:100%;height:auto;aspect-ratio:4/3;border-radius:0}.home-moment-grid h3{font-size:17px;padding:16px 18px}}
