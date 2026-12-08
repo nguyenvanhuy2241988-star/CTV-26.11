@@ -19,7 +19,7 @@ export default defineConfig({
       handler(_html, ctx) {
         // Track public pages only. The hosted tracker also restricts production hosts.
         const page = path.basename(ctx.filename);
-        if (['quan-tri.html', 'HANDOFF-NOTICE.html'].includes(page)) return [];
+        if (['quan-tri.html', 'HANDOFF-NOTICE.html', '404.html'].includes(page)) return [];
         if (_html.includes('src="https://www.lyhu.com.vn/cvt-analytics.js"')) return [];
         return [{
           tag: 'script',
